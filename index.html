@@ -186,6 +186,206 @@ function extra(i,s,more){hl(s);hl(more);
  IMG[i].forEach(([n,src])=>{const f=el('button',`<img src="${src}" alt="Slide ${n}"><span>Slide ${n}</span>`);
   f.onclick=()=>{const d=el('dialog',`<img src="${src}" alt="Slide ${n}">`);d.onclick=()=>d.remove();document.body.append(d);d.showModal()};w.append(f)});
  g.append(w);return g}
+const H=`Tế bào ung thư là tế bào|tăng trưởng, phân chia không kiểm soát|ngừng phân chia vĩnh viễn|chỉ chết theo chương trình|biệt hóa hoàn toàn
+Kết quả của phân chia không kiểm soát là|khối u bất thường|mô biệt hóa mới|giảm số tế bào|tăng apoptosis
+Di căn là hiện tượng tế bào ung thư|di chuyển và xâm lấn mô ở nơi khác|đứng yên trong khối u|tự sửa ADN|trở lại bình thường
+Bệnh ung thư là|nhóm bệnh do tế bào ung thư gây ra|một bệnh nhiễm khuẩn duy nhất|mọi khối u lành|bệnh do thiếu máu
+Tế bào bình thường chết theo|chương trình được kiểm soát|cách ngẫu nhiên hoàn toàn|sự xâm lấn|quá trình di căn
+Có yếu tố tăng trưởng, tế bào bình thường sẽ|phân chia|chết ngay|di căn|mất nhân
+Không có yếu tố tăng trưởng, tế bào ung thư|vẫn phân chia|ngừng phân chia|chết hết|biệt hóa
+Số nhân của tế bào bình thường trên slide|đơn nhân|đa nhân|không nhân|ba nhân
+Hạch nhân ở tế bào ung thư thường|nhiều|chỉ một|không có|rất đều
+Chất nhiễm sắc mảnh gặp ở|tế bào bình thường|tế bào ung thư|tế bào di căn|khối u ác
+So với bình thường, tế bào chất của tế bào ung thư|tương đối ít|rất nhiều|bằng nhau|gấp ba
+Nhân của tế bào bình thường|nhỏ, hình dạng đồng đều|lớn, biến dạng|đa hạch|nhiễm sắc thô
+Tế bào bình thường sắp xếp|đồng đều thành các mô riêng biệt|lộn xộn|chồng chất vô hạn|rời rạc trong máu
+Hình dạng, kích thước tế bào ung thư|thay đổi|đồng đều|cố định|giống hệt mô gốc
+Tế bào bình thường có marker bề mặt|xuất hiện bình thường|hoàn toàn mới|không có|luôn đột biến
+Màng và tế bào chất tế bào ung thư có thể|xuất hiện phân tử lạ|mất hết protein|cứng như thành thực vật|không đổi
+Thay đổi bộ khung và mất kết dính giúp tế bào ung thư|xâm lấn, di căn|biệt hóa|chết theo chương trình|đứng yên
+Bào quan của tế bào ung thư|bị biến đổi|không thay đổi|biến mất hết|tăng biệt hóa
+Tế bào ung thư không thực hiện được chức năng vì|mất yếu tố biệt hóa|có quá nhiều tế bào chất|apoptosis mạnh|chia quá chậm
+Apoptosis là|chết theo chương trình|di căn|tạo mạch|đột biến điểm
+Tế bào ung thư đáp ứng tín hiệu từ tế bào lân cận thế nào?|Không đáp ứng|Đáp ứng nhanh hơn|Ngừng chia ngay|Tự chết
+Cách dùng oxy của tế bào ung thư|kém hiệu quả|rất hiệu quả|không bao giờ cần|giống hệt bình thường
+Khả năng phân chia của tế bào ung thư|vô hạn độ|đúng một lần|bị giới hạn chặt|không có
+Vật chất di truyền của tế bào ung thư|ADN hư hỏng|ADN hoàn hảo|không có ADN|chỉ có ARN
+Đâu KHÔNG phải đặc điểm tế bào ung thư?|Biệt hóa cao|Đa nhân|Mất kết dính|Phân chia vô hạn
+Carcinoma bắt nguồn từ|biểu mô|mô liên kết|tế bào máu|hạch bạch huyết
+Ung thư đại trực tràng là|carcinoma|sarcoma|leukemia|melanoma
+Ung thư tuyến tiền liệt là|carcinoma|lymphoma|sarcoma|leukemia
+Ung thư mô mỡ thuộc|sarcoma|carcinoma|lymphoma|melanoma
+Ung thư cơ thuộc|sarcoma|leukemia|carcinoma|lymphoma
+Ung thư bạch cầu thuộc|leukemia|lymphoma|melanoma|sarcoma
+Lymphoma là ung thư|bạch huyết|da|cơ|biểu mô vú
+Vị trí hạch được nêu với lymphoma|cổ, nách, bẹn|gan, mật, tụy|tim, phổi, thận|da, tóc, móng
+Ung thư sắc tố da, mắt|Melanoma|Carcinoma|Myeloma|Lymphoma
+Multiple myeloma là|đa u tủy xương|ung thư sắc tố|ung thư cơ|ung thư hạch
+Ung thư tế bào thần kinh gặp ở|não và tủy sống|gan và lách|da và tóc|tim và phổi
+Loại nào được xếp ở nhóm khác trên slide?|Ung thư tế bào sinh dục|Carcinoma|Sarcoma|Leukemia
+Tế bào ung thư khởi đầu từ|tế bào bình thường bị đột biến|bạch cầu chết|virus tự nhân đôi|mô sẹo
+Lỗi được nêu trong cơ chế phát sinh|ADN sao chép lỗi|màng hòa tan|thiếu nước|mất hemoglobin
+Tế bào đột biến lẩn tránh|cơ chế kiểm soát chu kỳ tế bào|mọi mạch máu|sự phân chia|đột biến mới
+Qua các lần phân chia, đột biến|tích lũy thêm|tự mất hết|không di truyền cho tế bào con|chỉ giảm đi
+Khối u phát triển nhờ|oxy và chất dinh dưỡng từ máu|ánh sáng|chỉ nước bọt|không cần dinh dưỡng
+Khi khối u lớn, nhu cầu máu|tăng|giảm|bằng không|không đổi
+Hiện tượng hình thành mạch máu mới giúp khối u|tăng trưởng, to dần|tự tiêu|biệt hóa|ngừng di căn
+Tế bào ung thư tách khỏi khối u dễ do|liên kết tế bào yếu|liên kết rất chặt|thành tế bào dày|thiếu nhân
+Tên tiếng Anh của di căn|metastasis|apoptosis|mitosis|mutation
+Đường di căn gồm máu và|bạch huyết|mật|dịch tiêu hóa|mồ hôi
+Trong hình di căn, ung thư nguyên phát ở|đại tràng|phổi|gan|não
+Tác nhân nào là tác nhân vật lý?|Tia cực tím|Virus|Vi khuẩn|Hóa chất thuốc lá
+Tác nhân nào là tác nhân hóa học?|Chất trong thuốc lá|Virus|Tia cực tím|Vi khuẩn
+Tác nhân nào là tác nhân sinh học?|Vi khuẩn|Amiăng|Chất phóng xạ|Tia UV
+Ngoài môi trường, nguyên nhân còn là|di truyền|nhóm máu|chiều cao|màu tóc
+BRCA là gen giúp|sửa chữa ADN bị hư hỏng|tạo mạch máu|phân chia vô hạn|tiết hormone
+Người mang đột biến BRCA1 hoặc BRCA2|nguy cơ cao mắc ung thư vú|chắc chắn không mắc ung thư|miễn nhiễm virus|không sửa được protein máu
+BRCA1 và BRCA2 thực chất là|hai gen khác nhau|một alen duy nhất|hai loại virus|hai hormone
+Phương pháp loại bỏ khối u ác tính là|phẫu thuật|hóa trị|liệu pháp gen|hormone
+Mục đích phẫu thuật khối u là|ngăn ngừa lây lan|kích thích tạo mạch|tăng đột biến|bổ sung hormone
+Hóa trị dùng|hóa chất diệt tế bào ung thư|tia gamma|tế bào gốc|kháng thể duy nhất
+Theo hình hóa trị, thuốc làm tế bào ung thư|chết|biệt hóa tốt|chia nhanh hơn|di căn
+Thuốc gây độc tế bào theo slide dùng đường|tĩnh mạch|bôi da|nhỏ mắt|hít
+Thuốc điều trị đích theo slide dùng đường|uống|đặt dưới lưỡi|bôi|nhỏ mũi
+Hạn chế của hóa trị dẫn đến hướng phát triển|liệu pháp đích|bỏ điều trị|phẫu thuật thẩm mỹ|truyền nước
+Gefitinib thuộc nhóm|ức chế tyrosine kinase|ức chế tạo mạch|hormone|vaccine
+Endostatin thuộc nhóm|ức chế tạo mạch|kháng oestrogen|ức chế PD-1|hóa chất phóng xạ
+Angiogenesis inhibitors là chất|ức chế tạo mạch|kích thích phân chia|gây đột biến|ức chế miễn dịch
+Đích trên bề mặt tế bào u gồm kháng nguyên u và|thụ thể yếu tố tăng trưởng|ribosom|ti thể|lysosom
+Antisense trong hình liệu pháp đích tác động tới|nhân và mRNA|màng nhầy|mạch máu|khung xương
+Apoptosis agonists có tác dụng|kích hoạt chết theo chương trình|ngăn chết tế bào|tạo mạch|tăng di căn
+Metalloproteinase inhibitors thuộc|liệu pháp đích|xạ trị|ghép tủy|phẫu thuật
+Xạ trị KHÔNG dùng loại nào sau đây theo slide?|Sóng siêu âm|Tia X|Tia gamma|Hạt nặng
+Xạ trị kết hợp phẫu thuật dùng cho|ung thư đầu cổ, thanh quản, tử cung|ung thư máu|đa u tủy|mọi u lành
+Xạ + hóa + phẫu thuật được nêu cho|ung thư vú, thực quản, phổi|cảm cúm|bạch cầu|u lành da
+Liệu pháp miễn dịch nhằm|cải thiện khả năng miễn dịch chống ung thư|ức chế toàn bộ miễn dịch|diệt tế bào bằng tia|cắt tuyến nội tiết
+PD-L1 trong hình nằm trên|tế bào u|tế bào T|hồng cầu|tế bào gốc
+Anti-PD-1 gắn vào|PD-1|PD-L1|thụ thể oestrogen|ADN
+Chặn tương tác PD-1 và PD-L1 giúp|hệ miễn dịch hoạt động trở lại|khối u ẩn nấp tốt hơn|tạo mạch|giảm tế bào T
+Công cụ nào thuộc liệu pháp miễn dịch?|Cytokine|Tamoxifen|Tia gamma|Dao mổ
+Ví dụ liệu pháp miễn dịch trên slide dùng cho|ung thư phổi|ung thư xương|u lành|sỏi thận
+Liệu pháp hormone dùng cho tế bào ung thư|cần hormone để phát triển|không có thụ thể nào|đã chết|do vi khuẩn
+Hai cách của liệu pháp hormone|đối kháng hormone, cắt tuyến nội tiết|chiếu tia, ghép tủy|tiêm ADN, antisense|mổ, hóa chất
+Oestrogen gắn thụ thể trên tế bào ung thư vú làm|tế bào có thể phát triển|tế bào chết ngay|mất nhân|ngừng chia
+Tamoxifen là thuốc|chặn thụ thể oestrogen|ức chế tyrosine kinase|gây độc phóng xạ|ức chế PD-L1
+Đâu là một cách làm liệu pháp gen?|Chuyển gen nhờ virus|Chiếu electron|Cắt tuyến giáp|Truyền tiểu cầu
+Mục đích của liệu pháp gen|sửa lỗi di truyền, diệt tế bào, điều hòa miễn dịch|tăng đột biến|tạo khối u|giảm oxy toàn thân
+Biến đổi di truyền trong liệu pháp gen có thể làm trên|tế bào khối u đã cắt bỏ|hồng cầu chết|huyết tương|móng tay
+Ghép tủy có thể dùng tủy xương hoặc|tế bào gốc|tế bào thần kinh|tế bào sừng|huyết tương
+Tế bào gốc tủy xương tạo ra|bạch cầu, hồng cầu, tiểu cầu|tế bào thần kinh|tế bào cơ tim|tế bào da
+Ghép tủy quan trọng với|bệnh bạch cầu, u lympho|melanoma da khu trú|u lành|viêm họng
+Biện pháp phòng ung thư về tác nhân là|tránh tác nhân gây đột biến ADN|tăng phơi nắng|hút thuốc|tiếp xúc amiăng
+Khám sức khỏe phòng ung thư nên|định kỳ|chỉ khi quá nặng|không cần|một lần trong đời
+Về đời sống tinh thần cần|ổn định, tránh căng thẳng|luôn thức khuya|làm việc không nghỉ|lo lắng liên tục
+Chế độ ăn uống, sinh hoạt phòng bệnh cần|điều độ, khoa học|thất thường|nhịn ăn kéo dài|nhiều rượu
+Số biện pháp phòng tránh được liệt kê|4|2|6|8
+Định hướng nào KHÔNG nằm trong sơ đồ điều trị chung?|Liệu pháp kháng sinh|Liệu pháp đích|Liệu pháp xạ trị|Liệu pháp hormone
+Liệu pháp nào chiếu bức xạ vào khối u?|Xạ trị|Hóa trị|Miễn dịch|Ghép tủy
+Tính chất nào của u giúp phân biệt ung thư trong định nghĩa?|Xâm lấn mô xung quanh|Luôn có vỏ bọc kín|Không lớn thêm|Tự biến mất
+Chất nhiễm sắc của tế bào ung thư được mô tả là|dày, thô|mảnh, đều|không màu|biến mất
+Cắt bỏ tuyến nội tiết thuộc liệu pháp|hormone|gen|đích|miễn dịch
+Tiêm ADN vào khối u thuộc liệu pháp|gen|xạ trị|hormone|phẫu thuật
+CAR T cell trong hình thuộc liệu pháp|miễn dịch|hóa trị|xạ trị|nội tiết`.split('\n');
+const H2=`Một khối u lớn dần nhưng chưa lan, dấu hiệu nào cho thấy nó ác tính?|Xâm lấn mô xung quanh|Có tế bào sống|Cần oxy|Nằm ở biểu mô
+Điểm khác cốt lõi giữa tế bào thường và ung thư nằm ở|khả năng kiểm soát tăng trưởng, chia và chết|việc có nhân hay không|việc có màng hay không|việc dùng glucose hay không
+Trong đĩa nuôi bỏ yếu tố tăng trưởng mà tế bào vẫn chia, đó là|tế bào ung thư|tế bào bình thường|tế bào đã apoptosis|hồng cầu
+Tiêu bản có nhiều tế bào đa nhân, nhiễm sắc thô, gợi ý|tế bào ung thư|mô biệt hóa tốt|mô bình thường|tế bào đang nghỉ
+Cặp đặc điểm đúng của tế bào bình thường|đơn nhân, tế bào chất lớn|đa nhân, tế bào chất bé|đa hạch, nhiễm sắc thô|nhân biến dạng, sắp xếp lộn xộn
+Cặp đặc điểm đúng của tế bào ung thư|tế bào chất ít, đa hạch nhân|nhân nhỏ, đơn hạch|nhiễm sắc mảnh, biệt hóa|sắp xếp đều, marker bình thường
+Tỷ lệ nhân so với tế bào chất của tế bào ung thư thường|tăng|giảm|bằng không|không đổi
+Đặc điểm nào thuộc hình thái?|Nhân biến dạng|Không đáp ứng miễn dịch|Phân chia vô hạn|Phụ thuộc đường phân
+Đặc điểm nào thuộc chuyển hóa?|Phụ thuộc đường phân|Đa hạch nhân|Sắp xếp lộn xộn|Mất kết dính
+Đặc điểm nào liên quan trực tiếp đến di căn?|Mất kết dính tế bào|Chất nhiễm sắc mảnh|Đơn hạch|Biệt hóa cao
+Đặc điểm nào giúp khối u thoát khỏi giám sát của cơ thể?|Không đáp ứng miễn dịch|Tăng biệt hóa|Kết dính chặt|Tăng apoptosis
+Marker mới trên tế bào ung thư có thể giúp|làm đích nhận diện cho điều trị|làm khối u biến mất ngay|khôi phục biệt hóa|ngăn mọi đột biến
+Tế bào mất biệt hóa thì|mất đặc điểm và chức năng riêng|giống mô gốc hơn|ngừng chia|kết dính mạnh hơn
+Không theo apoptosis làm cho|tế bào hỏng vẫn sống và nhân lên|tế bào hỏng bị loại nhanh|ADN được sửa hết|khối u nhỏ lại
+Không đáp ứng tín hiệu lân cận khiến tế bào|tiếp tục chia dù đã chật|ngừng chia đúng lúc|tự biệt hóa|dính chặt hơn
+U ở lớp biểu mô của vú được xếp là|carcinoma|sarcoma|lymphoma|leukemia
+Khối u ác của mô mỡ ở đùi là|sarcoma|carcinoma|melanoma|leukemia
+Nhiều tế bào máu ác tính lưu hành từ tủy gợi ý|leukemia|sarcoma|melanoma|carcinoma
+Hạch cổ to do tế bào lympho ác tính là|lymphoma|leukemia|myeloma|sarcoma
+Nốt sắc tố ở da hóa ác tính là|melanoma|carcinoma đại tràng|lymphoma|sarcoma cơ
+Cặp đúng|Sarcoma – mô liên kết|Carcinoma – máu|Lymphoma – sắc tố|Melanoma – cơ
+Cặp sai|Leukemia – mô mỡ|Carcinoma – biểu mô|Lymphoma – hạch|Melanoma – sắc tố bào
+Nhóm nào toàn carcinoma?|Vú, đại trực tràng, tiền liệt|Vú, cơ, mỡ|Máu, hạch, da|Não, xương, cơ
+Thứ tự đúng trong phát sinh ung thư|đột biến, tăng sinh, xâm lấn, di căn|di căn, đột biến, tăng sinh, xâm lấn|xâm lấn, đột biến, di căn, tăng sinh|tăng sinh, di căn, đột biến, xâm lấn
+Sau đột biến đầu tiên, để thành tế bào ác tính thường cần|thêm nhiều đột biến tích lũy|không cần gì thêm|mất hết ADN|ngừng phân chia
+Vì sao đột biến lan trong quần thể tế bào?|Tế bào mang đột biến tiếp tục phân chia|Đột biến lây qua không khí|Tế bào lành sao chép ADN hộ|Apoptosis nhân đột biến
+Nếu chặn tạo mạch mới, khối u sẽ|khó lớn thêm do thiếu oxy, dinh dưỡng|lớn nhanh hơn|di căn chắc chắn|biệt hóa hoàn toàn
+Mạch máu trong khối u vừa nuôi u vừa|tạo đường cho tế bào đi xa|ngăn di căn|diệt tế bào u|sửa ADN
+Ổ ung thư ở gan do tế bào đại tràng di chuyển đến gọi là|di căn|ung thư nguyên phát ở gan|u lành|apoptosis
+Ung thư nguyên phát là|khối u ở nơi khởi phát ban đầu|ổ di căn xa nhất|khối u lành|hạch phản ứng
+Ngoài máu, tế bào ung thư có thể theo|hệ bạch huyết|sợi thần kinh duy nhất|đường mồ hôi|tóc
+Người thợ tiếp xúc amiăng thuộc nguy cơ do tác nhân|vật lý|sinh học|di truyền|dinh dưỡng
+Người hút thuốc chịu tác nhân chủ yếu là|hóa học|sinh học|di truyền|cơ học
+Phơi nắng lâu làm tăng nguy cơ do|tia cực tím|virus|amiăng|hormone
+Người có mẹ truyền gen BRCA1 đột biến thì|nguy cơ ung thư vú cao hơn|chắc chắn bị ung thư ngay|không cần khám|miễn nhiễm ung thư
+Gen sửa chữa ADN bị hỏng dẫn đến|đột biến dễ tích lũy|ADN bền hơn|ngừng mọi đột biến|tăng apoptosis chắc chắn
+Đâu không thuộc tác nhân môi trường trên slide?|Di truyền|Tia cực tím|Virus|Chất phóng xạ
+Bức xạ vừa là nguyên nhân vừa dùng điều trị vì|làm tổn thương ADN|bổ sung oxy|tăng biệt hóa|diệt virus duy nhất
+Phương pháp tác động tại chỗ gồm|phẫu thuật, xạ trị|hóa trị, ghép tủy|hormone, miễn dịch|đích, gen
+Khối u khu trú, cắt được, biện pháp loại trực tiếp là|phẫu thuật|ghép tủy|liệu pháp hormone|antisense
+Vì sao hóa trị gây nhiều tác dụng phụ?|Hại cả tế bào khỏe mạnh|Chỉ chiếu vào một điểm|Không vào máu|Chỉ tác động PD-1
+Liệu pháp đích khác hóa trị ở|nhắm vào phân tử đặc hiệu|dùng tia gamma|cắt bỏ khối u|truyền tủy
+So sánh theo slide, hiệu quả nào cao hơn?|Liệu pháp đích hơn hóa trị|Hóa trị hơn liệu pháp đích|Bằng nhau|Không nêu số
+Cặp thuốc ức chế tyrosine kinase|Glivec, Gefitinib|Avastin, Endostatin|Tamoxifen, Avastin|Angiostatin, Glivec
+Nhóm ức chế tạo mạch|Angiostatin, Endostatin, Avastin|Glivec, Gefitinib|Tamoxifen|Cytokine, CAR-T
+Avastin làm khối u khó lớn vì|hạn chế tạo mạch máu|chặn oestrogen|chiếu xạ|thay tủy
+Thụ thể yếu tố tăng trưởng có thể bị nhắm bởi|kháng thể trị liệu|dao mổ|tia cực tím|tủy ghép
+Liệu pháp antisense can thiệp vào|thông tin mRNA|lớp mỡ|mạch bạch huyết|bộ xương
+Thuốc chủ vận apoptosis khắc phục đặc điểm|tế bào ung thư không chết theo chương trình|tế bào ung thư dùng đường|tế bào chất ít|nhân lớn
+Thuốc ức chế metalloproteinase được xếp trong|liệu pháp đích|xạ trị|hormone|phẫu thuật
+Tia nào là bức xạ điện từ dùng trong xạ trị?|Tia X và gamma|Sóng radio và âm|Tia hồng ngoại|Ánh sáng đỏ
+Ung thư thanh quản theo slide thường kết hợp xạ trị với|phẫu thuật|ghép tủy|hormone|liệu pháp gen
+Ung thư trực tràng theo slide có thể phối hợp|xạ, hóa và phẫu thuật|chỉ hormone|chỉ ghép tủy|chỉ vaccine
+Tế bào u dùng PD-L1 để|làm tế bào T bất hoạt|hút oxy|tạo mạch|sửa ADN
+Thuốc anti-PD-L1 gắn vào phân tử trên|tế bào u|hồng cầu|ti thể|thụ thể oestrogen
+Liệu pháp miễn dịch khác hóa trị ở chỗ|huy động hệ miễn dịch của cơ thể|dùng bức xạ|cắt khối u|chỉ bổ sung hormone
+CAR-T là|tế bào T được gắn thụ thể để nhận diện tế bào u|một loại hormone|một tia xạ|tế bào ung thư nuôi cấy
+Bộ công cụ miễn dịch gồm|kháng thể, cytokine, vaccine|dao mổ, tia X|tamoxifen, Glivec|tủy, xương
+Liệu pháp hormone chỉ hợp lý khi khối u|phụ thuộc hormone để phát triển|là mọi sarcoma|không có thụ thể|do virus
+Tamoxifen làm tế bào ung thư vú không lớn vì|oestrogen không gắn được vào thụ thể|tế bào mất máu|tia diệt nhân|tủy được thay
+Cắt tuyến nội tiết nhằm|giảm nguồn hormone nuôi khối u|tăng hormone|tăng miễn dịch bằng tia|chuyển gen
+Liệu pháp chuyển ADN vào tế bào là|liệu pháp gen|liệu pháp hormone|xạ trị|phẫu thuật
+Trong liệu pháp gen, virus đóng vai trò|vật chuyển gen|hormone|nguồn bức xạ|tế bào đích
+Đảo ngược trạng thái ác tính nhờ|sửa chữa lỗi di truyền|tăng đột biến|cắt mạch bạch huyết|uống hormone
+Sau điều trị tiêu diệt tủy, ghép tế bào gốc để|tạo lại tế bào máu|chặn oestrogen|cắt u đặc|chiếu xạ tiếp
+Người bị đa u tủy tái phát có thể được chỉ định|ghép tủy|tamoxifen|cắt tuyến vú|không có hướng nào
+Người cho trong hình ghép tủy cung cấp|tủy xương chứa tế bào gốc|khối u|kháng sinh|hormone
+Khám định kỳ giúp chủ yếu|phát hiện sớm|làm ADN đột biến|thay thế mọi điều trị|tăng tạo mạch
+Tránh tác nhân đột biến là phòng bệnh ở khâu|khởi phát ban đầu|sau di căn|sau phẫu thuật|sau ghép tủy
+Việc nào phù hợp biện pháp phòng tránh?|Không hút thuốc, sinh hoạt điều độ|Phơi nắng gắt kéo dài|Tiếp xúc amiăng không bảo hộ|Bỏ khám sức khỏe
+Cặp đúng về liệu pháp và cơ chế|Xạ trị – bức xạ ion hóa|Hormone – chiếu tia|Ghép tủy – chặn PD-1|Phẫu thuật – chuyển gen
+Cặp đúng về thuốc và đích|Tamoxifen – thụ thể oestrogen|Glivec – PD-1|Avastin – oestrogen|Anti-PD-1 – tyrosine kinase
+Liệu pháp nào được nêu dùng cho u lympho?|Ghép tủy hoặc tế bào gốc|Tamoxifen|Cắt tuyến giáp|Chỉ ăn kiêng
+Tế bào ung thư chia vô hạn và không chết sẽ dẫn đến|số tế bào tích tụ tăng|mô nhỏ lại|biệt hóa tăng|hết nhu cầu máu
+Khi khối u thiếu chức năng của mô gốc, nguyên nhân là|mất biệt hóa|tăng kết dính|tăng apoptosis|chất nhiễm sắc mảnh
+Thay đổi nào xảy ra ở bộ khung tế bào ung thư?|Biến đổi, hỗ trợ di chuyển xâm lấn|Cứng lại thành vỏ|Biến thành ADN|Không liên quan di căn
+Yếu tố nào KHÔNG thúc đẩy khối u tiến triển?|Apoptosis hoạt động tốt|Đột biến tích lũy|Mạch máu mới|Mất kiểm soát chu kỳ
+Virus xuất hiện trên slide với tư cách nguyên nhân và còn|công cụ điều trị, chuyển gen|hormone|tia xạ|tế bào máu
+Vaccine trong sơ đồ được xếp vào|liệu pháp miễn dịch|xạ trị|phẫu thuật|hormone
+Mục tiêu chung của các liệu pháp là|loại bỏ hoặc kìm hãm tế bào ung thư|tăng đột biến|nuôi khối u|giảm miễn dịch
+Người bệnh cần cả xạ, hóa và mổ gọi là|điều trị phối hợp|tự khỏi|phòng bệnh cấp một|di căn
+Hóa trị xử lý được tế bào đã lan vì thuốc|đi khắp cơ thể theo máu|chỉ tác dụng nơi mổ|không vào tế bào|là tia chiếu ngoài
+Tế bào lành nào dễ bị hóa trị ảnh hưởng?|Tế bào phân chia nhanh|Tế bào không bao giờ chia|Sợi keo|Chất khoáng xương
+Trong hình phát triển khối u, giai đoạn đầu tiên là|một tế bào mang đột biến|u xâm nhập mạch|ổ di căn phổi|mạch máu mới hoàn chỉnh
+Trong hình đó, giai đoạn muộn cho thấy tế bào u|vào mạch và đi nơi khác|biến mất|trở lại biểu mô bình thường|ngừng đột biến
+Carcinoma và sarcoma khác nhau chủ yếu ở|mô nguồn gốc|việc có nhân|cách đọc ADN|nhóm máu
+Leukemia khác lymphoma ở chỗ lymphoma chủ yếu là ung thư|hạch bạch huyết|hồng cầu|tiểu cầu|da
+Ung thư sắc tố bào còn gặp ngoài da ở|mắt|móng giả|men răng|thủy tinh thể nhân tạo
+Ung thư nội tiết thần kinh được slide xếp vào|các loại khác|sarcoma|leukemia|lymphoma
+Đặc điểm ADN hư hỏng của tế bào ung thư liên quan đến|đột biến gen|tăng biệt hóa|kết dính chặt|chia có kiểm soát
+Ghép tủy KHÁC liệu pháp gen ở chỗ|đưa tế bào gốc để tái tạo tủy|cắt bỏ u đặc|chặn thụ thể|chiếu bức xạ
+Nhóm bệnh ung thư được định nghĩa dựa trên nguyên nhân trực tiếp là|tế bào ung thư|mọi loại vi khuẩn|thiếu vitamin|chấn thương
+Khối u hình thành trực tiếp do|tế bào tăng sinh mất kiểm soát|tế bào ngừng chia|apoptosis tăng|mạch máu thoái hóa
+Kết dính yếu và bộ khung biến đổi là cơ sở của|xâm lấn|biệt hóa|đơn nhân|nhiễm sắc mảnh
+Sử dụng oxy kém nên tế bào ung thư tăng nhu cầu|glucose|cholesterol duy nhất|nước cất|sắt kim loại
+Xạ trị khác phẫu thuật ở chỗ|diệt tế bào bằng bức xạ, không cắt bỏ|phải truyền tủy|dùng hormone|chuyển ADN
+Liệu pháp nào trực tiếp đưa vật liệu di truyền vào tế bào?|Liệu pháp gen|Hóa trị|Xạ trị|Phẫu thuật
+Liệu pháp gen có thể chuyển ADN vào khối u hoặc|tế bào bình thường|hồng cầu trưởng thành đã mất nhân|sợi keo|huyết tương
+Đích nội bào trong hình liệu pháp đích là|phân tử truyền tín hiệu|thành tế bào|lục lạp|plasmid vi khuẩn
+Biện pháp nào tác động đến stress?|Giữ ổn định đời sống tinh thần|Ghép tủy|Xạ trị|Cắt tuyến nội tiết`.split('\n');
 let view=0;
 const $=s=>document.querySelector(s),
 mix=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]),
@@ -195,8 +395,8 @@ const Q=i=>T[i][2].split('\n');
 
 function menu(cur){
  const n=$('#nav');n.innerHTML='';let k=0;
- const labels=T.map((t,i)=>[t[0]+(best[i]!=null?` ${best[i]}%`:''),i]).concat([['🏆 Thi thử 30 câu','x'],['🔁 Câu từng sai','w']]);
- [1,2,3,4].forEach(size=>{const r=el('div','','row');
+ const labels=T.map((t,i)=>[t[0]+(best[i]!=null?` ${best[i]}%`:''),i]).concat([['🏆 Thi thử 30 câu','x'],['🔁 Câu từng sai','w'],['🐱 100 câu (bộ 1)','h'],['😺 100 câu (bộ 2)','h2']]);
+ [1,2,3,4,2].forEach(size=>{const r=el('div','','row');
   labels.slice(k,k+=size).forEach(([l,i])=>{const b=el('button',l);b.setAttribute('aria-current',i===cur);b.onclick=()=>show(i);r.append(b)});n.append(r)});
 }
 let wrong=new Set();
@@ -212,7 +412,7 @@ function show(i){
   a.append(bar,s,more,extra(i,s,more));pick(view);quiz(mix(Q(i)),i)
  }else{
   const all=T.flatMap((t,j)=>Q(j));
-  const list=i=='x'?mix(all).slice(0,30):mix([...wrong]);
+  const list=i=='h2'?mix(H2):i=='h'?mix(H):i=='x'?mix(all).slice(0,30):mix([...wrong]);
   if(list.length)quiz(list,i);else a.append(el('section','Chưa có câu sai nào. Hãy làm quiz ở một phần trước nhé 🐱'));
  }
 }
